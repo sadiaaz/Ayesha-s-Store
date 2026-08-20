@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Configurable SEO Title & Meta -->
+    <title>StoreName | Premium Products in Pakistan</title>
+    <meta name="description" content="Shop quality products in Pakistan at great prices. Browse our collection and order easily through WhatsApp with fast delivery.">
+    <meta name="keywords" content="online shopping Pakistan, WhatsApp store, quality products">
+    <meta name="author" content="StoreName">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#25d366">
+    
+    <!-- Canonical URL (Replace with your actual HTTPS domain) -->
+    <link rel="canonical" href="https://REPLACE_WITH_YOUR_DOMAIN/">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="StoreName | Premium Products in Pakistan">
+    <meta property="og:description" content="Shop quality products in Pakistan at great prices. Browse our collection and order easily through WhatsApp with fast delivery.">
+    <meta property="og:url" content="https://REPLACE_WITH_YOUR_DOMAIN/">
+    <meta property="og:site_name" content="StoreName">
+    <meta property="og:image" content="https://REPLACE_WITH_YOUR_DOMAIN/images/og-image.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="StoreName | Premium Products in Pakistan">
+    <meta name="twitter:description" content="Shop quality products in Pakistan at great prices. Browse our collection and order easily through WhatsApp with fast delivery.">
+    <meta name="twitter:image" content="https://REPLACE_WITH_YOUR_DOMAIN/images/og-image.jpg">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data (JSON-LD) for Organization & WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "StoreName",
+      "url": "https://REPLACE_WITH_YOUR_DOMAIN/",
+      "logo": "https://REPLACE_WITH_YOUR_DOMAIN/images/logo/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+923340298308",
+        "contactType": "customer service",
+        "areaServed": "PK",
+        "availableLanguage": ["English", "Urdu"]
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "StoreName",
+      "url": "https://REPLACE_WITH_YOUR_DOMAIN/"
+    }
+    </script>
+
+    <!--
+      ARCHITECTURE EXPANSION NOTE (FOR FUTURE SEO):
+      To expand to multi-page product SEO later:
+      Create routes like /products/shoes, /products/headphones
+      and add individual Product JSON-LD schema on those canonical pages.
+    -->
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" role="region" aria-label="Announcement">
+        <span data-lang="announcement">🚚 Fast Nationwide Delivery Across Pakistan | Order via WhatsApp</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="#" class="brand-logo" aria-label="Store Home">
+                <span class="logo-text">Store<span class="highlight">Name</span></span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" data-lang="navHome">Home</a></li>
+                <li><a href="#products" data-lang="navProducts">Products</a></li>
+                <li><a href="#features" data-lang="navFeatures">Features</a></li>
+                <li><a href="#reviews" data-lang="navReviews">Reviews</a></li>
+                <li><a href="#faq" data-lang="navFaq">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Language Selector -->
+                <select id="langSelect" class="lang-select" aria-label="Select Language" onchange="changeLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="ur">اردو</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="ar">العربية</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="zh">中文</option>
+                </select>
+
+                <!-- Cart Button Trigger -->
+                <button class="cart-trigger" id="cartTrigger" onclick="toggleCartModal()" aria-label="View Shopping Cart">
+                    🛒 <span class="cart-text" data-lang="cart">Cart</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+
+                <!-- Mobile Hamburger Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="hamburger-icon">☰</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge" data-lang="heroBadge">Premium Quality • Fast Delivery</span>
+                    <h1 data-lang="heroHeading">Quality Products, Delivered to Your Door</h1>
+                    <p class="hero-description" data-lang="heroDesc">
+                        Shop quality products at great prices and place your order directly through WhatsApp with reliable service nationwide.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#products" class="btn btn-primary" data-lang="shopNow">Shop Now</a>
+                        <a href="https://wa.me/923340298308?text=Hello!%20I%20have%20an%20inquiry%20about%20your%20products." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-lang="orderWhatsapp">
+                            💬 Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="images/products/hero-banner.jpg" alt="Featured collection of premium products" width="600" height="400" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Why Choose Us -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <h2 class="section-title" data-lang="whyChooseUs">Why Choose Us</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚚</div>
+                        <h3 data-lang="feat1Title">Fast Delivery</h3>
+                        <p data-lang="feat1Desc">Prompt and reliable dispatch across all cities in Pakistan.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3 data-lang="feat2Title">Quality Products</h3>
+                        <p data-lang="feat2Desc">Carefully curated items verified for durability and performance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📲</div>
+                        <h3 data-lang="feat3Title">Easy WhatsApp Ordering</h3>
+                        <p data-lang="feat3Desc">No complicated checkout forms. Confirm details directly via chat.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎧</div>
+                        <h3 data-lang="feat4Title">Dedicated Support</h3>
+                        <p data-lang="feat4Desc">Direct customer support available for all your questions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-lang="ourProducts">Our Products</h2>
+                    <p class="section-subtitle" data-lang="productsSubtitle">Explore our handpicked collection below</p>
+                </div>
+                <div class="product-grid" id="productGrid">
+                    <!-- Products dynamically rendered by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2 class="section-title" data-lang="howItWorks">How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3 data-lang="step1Title">Choose Product</h3>
+                        <p data-lang="step1Desc">Browse our catalog and pick your favorite items.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3 data-lang="step2Title">Add to Cart</h3>
+                        <p data-lang="step2Desc">Select desired quantities and review your cart.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3 data-lang="step3Title">Order on WhatsApp</h3>
+                        <p data-lang="step3Desc">Send your structured order details to us directly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="reviews-section" id="reviews">
+            <div class="container">
+                <h2 class="section-title" data-lang="customerReviews">Customer Reviews</h2>
+                <div class="reviews-grid" id="reviewsGrid">
+                    <!-- Rendered via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Checkout / Cart Section -->
+        <section class="checkout-section" id="checkout">
+            <div class="container">
+                <h2 class="section-title" data-lang="completeOrder">Complete Your Order</h2>
+                <div class="checkout-layout">
+                    <!-- Order Summary Side -->
+                    <div class="order-summary-box">
+                        <h3 data-lang="orderSummary">Order Summary</h3>
+                        <div id="cartSummaryList" class="cart-summary-list">
+                            <!-- Items populated dynamically -->
+                        </div>
+                        <div class="summary-totals">
+                            <div class="total-row">
+                                <span data-lang="subtotal">Subtotal:</span>
+                                <span id="summarySubtotal">Rs. 0</span>
+                            </div>
+                            <div class="total-row grand-total">
+                                <strong data-lang="total">Total:</strong>
+                                <strong id="summaryTotal">Rs. 0</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Customer Information Form -->
+                    <form class="checkout-form" id="checkoutForm" onsubmit="handleCheckoutSubmit(event)">
+                        <h3 data-lang="deliveryDetails">Delivery Details</h3>
+                        <p class="form-disclaimer" data-lang="formDisclaimer">Your details are only used to format your WhatsApp order message.</p>
+
+                        <div class="form-group">
+                            <label for="custName" data-lang="lblFullname">Full Name *</label>
+                            <input type="text" id="custName" name="custName" required placeholder="e.g. Ali Ahmed" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custPhone" data-lang="lblPhone">Phone Number *</label>
+                            <input type="tel" id="custPhone" name="custPhone" required placeholder="e.g. 03341234567" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custCity" data-lang="lblCity">City *</label>
+                            <input type="text" id="custCity" name="custCity" required placeholder="e.g. Karachi" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custAddress" data-lang="lblAddress">Complete Delivery Address *</label>
+                            <textarea id="custAddress" name="custAddress" rows="3" required placeholder="House/Flat #, Street, Area..." class="form-input"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custNotes" data-lang="lblNotes">Order Notes (Optional)</label>
+                            <input type="text" id="custNotes" name="custNotes" placeholder="Special delivery instructions..." class="form-input">
+                        </div>
+
+                        <button type="submit" class="btn btn-whatsapp btn-block btn-lg" data-lang="btnSubmitWhatsapp">
+                            💬 Send Order to WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2 class="section-title" data-lang="faqTitle">Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary data-lang="faq1Q">How can I place an order?</summary>
+                        <p data-lang="faq1A">Simply add items to your cart, fill in your delivery details in the checkout section, and click "Send Order to WhatsApp". This opens WhatsApp with your complete order details ready to send.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary data-lang="faq2Q">How does WhatsApp ordering work?</summary>
+                        <p data-lang="faq2A">When you click the checkout button, your items and delivery address are formatted into a simple chat message. Our team confirms availability and processes your order directly via chat.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary data-lang="faq3Q">Do I need to create an account?</summary>
+                        <p data-lang="faq3A">No account creation is required. You can place your order immediately.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary data-lang="faq4Q">What payment methods are available?</summary>
+                        <p data-lang="faq4A">Payment details (Cash on Delivery, Bank Transfer, or Mobile Wallet) will be confirmed directly with you on WhatsApp prior to dispatch.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary data-lang="faq5Q">How long does delivery take across Pakistan?</summary>
+                        <p data-lang="faq5A">Standard delivery typically takes 2–4 business days depending on your destination city.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-Out / Drawer Cart Modal -->
+    <div class="cart-modal-overlay" id="cartOverlay" onclick="toggleCartModal()"></div>
+    <div class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+        <div class="cart-drawer-header">
+            <h3 data-lang="yourCart">Your Shopping Cart</h3>
+            <button class="close-btn" onclick="toggleCartModal()" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-drawer-body" id="cartDrawerBody">
+            <!-- Rendered dynamically -->
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="drawer-total-row">
+                <span data-lang="total">Total:</span>
+                <span id="drawerTotal">Rs. 0</span>
+            </div>
+            <a href="#checkout" class="btn btn-primary btn-block" onclick="toggleCartModal()" data-lang="proceedCheckout">Proceed to Checkout</a>
+            <button class="btn btn-secondary btn-block" onclick="clearCart()" data-lang="clearCart">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923340298308?text=Hello!%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Contact us on WhatsApp">
+        💬 <span class="wa-text">WhatsApp Us</span>
+    </a>
+
+    <!-- Mobile Sticky Order Bar -->
+    <div class="mobile-sticky-bar" id="mobileStickyBar">
+        <button class="btn btn-secondary" onclick="toggleCartModal()">
+            🛒 <span data-lang="viewCart">View Cart</span> (<span id="mobileCartCount">0</span>)
+        </button>
+        <a href="#checkout" class="btn btn-whatsapp">
+            💬 <span data-lang="orderWhatsapp">Order</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <span class="logo-text">Store<span class="highlight">Name</span></span>
+                <p data-lang="footerAbout">Quality products delivered directly to your doorstep with easy WhatsApp ordering across Pakistan.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-lang="contactUs">Contact Us</h4>
+                <p>WhatsApp: <a href="https://wa.me/923340298308" target="_blank" rel="noopener noreferrer">+92 334 0298308</a></p>
+                <p>Location: Pakistan</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 StoreName. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
